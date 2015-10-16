@@ -13,7 +13,7 @@ or
 git clone https://github.com/vk496/linset.git /usr/bin/linset
 
 3. Set Permissions:
-chmod', 'u+x', '/usr/bin/linset/linset
+chmod u+x /usr/bin/linset/linset
 
 4. you can then run then script with:
 /usr/bin/linset/linset
