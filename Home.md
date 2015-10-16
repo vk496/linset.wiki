@@ -1,6 +1,7 @@
 Welcome to the linset wiki!
 
 You can install Linset with a code segment from my kali2_fixer script: https://github.com/ompster/kali2_fixer
+Remember this is for a barebones kali linux 2 (sana) install
 
 1. Pre-requisites:
 apt-get install -y isc-dhcp-server Hostapd dnsmasq lighttpd php5-cgi
